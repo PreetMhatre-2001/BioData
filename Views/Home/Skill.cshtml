@@ -1,0 +1,157 @@
+﻿@{
+    ViewData["Title"] = "Skill";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="text-center Centered-Data1">
+    <h1 class="display-4">Skills</h1>
+</div>
+<hr />
+<div class="row">
+    <!--WEB-->
+    <div class="col">
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <!-- Front Side -->
+                <div class="flip-card-front card">
+                    <div class="card-body center-icon">
+                        @* <img src="../Images/download.png" class="card-img-top" alt="..."> *@
+                        <i class="fa fa-laptop"></i>
+                    </div>
+                </div>
+
+                <!-- Back Side -->
+                <div class="flip-card-back card">
+                    <div class="card-body">
+                        <h5>Web Application</h5>
+                        <hr />
+                        <p>
+                            ASP.NET C#/VB.NET (WebForms - MVC),
+                            ADO.NET,
+                            HTML, CSS, JavaScript,
+                            jQuery, AJAX, Bootstrap
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--DataBase-->
+    <div class="col">
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <!-- Front Side -->
+                <div class="flip-card-front card">
+                    <div class="card-body center-icon">
+                        @* <img src="../Images/download.png" class="card-img-top" alt="..."> *@
+                        <i class="fa fa-database"></i>
+                    </div>
+                </div>
+
+                <!-- Back Side -->
+                <div class="flip-card-back card">
+                    <div class="card-body">
+                        <h5>DataBase</h5>
+                        <hr />
+                        <p>
+                            SQL Server, PostgreSQL
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Others-->
+    <div class="col">
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <!-- Front Side -->
+                <div class="flip-card-front card">
+                    <div class="card-body center-icon">
+                        @* <img src="../Images/download.png" class="card-img-top" alt="..."> *@
+                        <i class="fa fa-code"></i>
+                    </div>
+                </div>
+
+                <!-- Back Side -->
+                <div class="flip-card-back card">
+                    <div class="card-body">
+                        <h5>Others</h5>
+                        <hr />
+                        <p>
+                            Git
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Container to hold the card and allow perspective */
+    .flip-card {
+        background-color: transparent;
+        width: 300px;
+        height: 19rem;
+        perspective: 1000px; /* adds depth */
+    }
+
+    /* Inner wrapper to rotate */
+    .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.6s;
+        transform-style: preserve-3d;
+    }
+
+    /* Flip on hover */
+    .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+
+    /* Front and back sides */
+    .flip-card-front,
+    .flip-card-back {
+        backdrop-filter: blur(10px);
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    /* Front */
+    .flip-card-front {
+        background-color: transparent;
+        border: 1px solid #dee2e6;
+    }
+
+    /* Back */
+    .flip-card-back {
+        background-color: transparent;
+        color: wheat;
+        transform: rotateY(180deg);
+    }
+
+    .card-body i {
+        font-size: xxx-large;
+    }
+
+    .card-body p {
+        text-shadow: 2px 1px 0 black;
+    }
+
+    .center-icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%; /* Make it take full height of card-body */
+    }
+</style>
